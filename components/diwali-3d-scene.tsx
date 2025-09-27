@@ -589,8 +589,7 @@ export default function Diwali3DScene() {
       <div className="absolute bottom-6 left-1/2 transform -translate-x-1/2 z-20">
         <div className="bg-black backdrop-blur-lg rounded-full px-8 py-3 border border-yellow-400/60">
           <p className="text-yellow-300 text-center font-medium text-xs">
-            ✨ May this Diwali bring joy, prosperity, and endless happiness GM
-            ✨
+            ✨ May this Diwali bring joy, prosperity, and endless happiness ✨
           </p>
         </div>
       </div>
